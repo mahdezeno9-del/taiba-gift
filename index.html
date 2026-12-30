@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلة صغيرة إلى قلب السنة الجديدة</title>
+<style>
+:root{--bg:#10091d;--panel:#211333;--purple:#b99aff;--pink:#f1c7e9;--gold:#e8d5a5}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;color:#fff;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(circle at 20% 15%,#45245f 0,transparent 34%),radial-gradient(circle at 85% 80%,#34204d 0,transparent 35%),var(--bg);display:grid;place-items:center;padding:22px}
+main{width:min(100%,560px);background:#1b1029eF;border:1px solid #b99aff55;border-radius:26px;padding:28px 22px;box-shadow:0 20px 70px #0008;text-align:center}
+.eyebrow{letter-spacing:3px;color:var(--gold);font-size:11px}.flower{font-size:38px;margin:12px}.step{display:none}.step.active{display:block;animation:fade .5s ease}
+h1{font-size:clamp(27px,7vw,39px);color:var(--pink);margin:12px 0}h2{color:var(--purple);font-size:23px}
+p{line-height:2;color:#eee0f4}.muted{color:#c6b4d2;font-size:13px}
+button{border:0;border-radius:999px;background:linear-gradient(120deg,#c59be9,#8f6acb);color:#1b1029;font-weight:bold;padding:13px 22px;margin:8px;cursor:pointer;font-size:15px}
+button.alt{background:#38264c;color:#f7eafa;border:1px solid #a88bc7}
+input{width:100%;padding:14px;border-radius:14px;border:1px solid #a88bc7;background:#120b1d;color:white;font-size:16px;text-align:center;margin:10px 0}
+.options{display:grid;gap:10px;margin:18px 0}.options button{margin:0;border-radius:15px;background:#38264c;color:white;border:1px solid #a88bc7}
+.options button:hover{background:#604078}.note{border:1px dashed #b99aff88;padding:17px;border-radius:18px;margin:18px 0;background:#ffffff08}
+footer{font-size:11px;color:#a994b7;margin-top:22px}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">A LITTLE NEW YEAR JOURNEY · 2027</div>
+  <div class="flower">💜 🪻 🎀</div>
+  <section class="step active" id="s0">
+    <h1>إلى طيوبتي ✨</h1>
+    <p>في حكاية صغيرة محضّرة إلك…<br>وكل صفحة فيها مفاجأة ألطف من اللي قبلها.</p>
+    <p class="muted">خدي وقتك، وافتحي الأبواب بالترتيب.</p>
+    <button onclick="go(1)">ابدئي الرحلة 🎀</button>
+  </section>
+  <section class="step" id="s1">
+    <h2>الباب الأول 🧸</h2>
+    <p>قبل ما نكمل… شو اللون اللي بيشبه عالمك؟</p>
+    <div class="options">
+      <button onclick="answer(1,true)">البنفسجي 💜</button>
+      <button onclick="answer(1,false)">الأزرق 💙</button>
+      <button onclick="answer(1,false)">الأخضر 💚</button>
+    </div><p class="muted" id="m1"></p>
+  </section>
+  <section class="step" id="s2">
+    <h2>الباب الثاني 🪻</h2>
+    <p>بين هالزهور… أي وحدة إلها مكان خاص؟</p>
+    <div class="options">
+      <button onclick="answer(2,false)">دوّار الشمس 🌻</button>
+      <button onclick="answer(2,true)">اللافندر والليلي 🪻</button>
+      <button onclick="answer(2,false)">التوليب 🌷</button>
+    </div><p class="muted" id="m2"></p>
+  </section>
+  <section class="step" id="s3">
+    <h2>الباب الثالث ✨</h2>
+    <p>اختاري كلمة بتحبي تلاقيها بآخر رسالة…</p>
+    <div class="options">
+      <button onclick="choose('دفا')">دفا 🤍</button>
+      <button onclick="choose('ضحكة')">ضحكة 🎀</button>
+      <button onclick="choose('أمل')">أمل 🌙</button>
+    </div>
+  </section>
+  <section class="step" id="s4">
+    <h2>وصلتي للمفاجأة الأخيرة 🎁</h2>
+    <div class="note">
+      <div style="font-size:34px">🪻 🧸 🎀</div>
+      <h1>كل عام وإنتِ بخير يا طيوبتي</h1>
+      <p>يا بنوتي، بتمنالك سنة جديدة مليانة أيام حلوة، وراحة لقلبك، وضحكات من قلبك، وأحلام تلاقي طريقها إلك.</p>
+      <p>خلي البنفسجي يضل لون تفاصيلك الحلوة، واللافندر يذكّرك إنو أبسط الأشياء ممكن تترك أجمل أثر.</p>
+      <p>شكرا لأنك بتضيفي للحكايات لمسة لطيفة، وللكلمات معنى أجمل. بتمنالك سنة تشبه الأشياء اللي بتحبيها… ناعمة، دافية، ومليانة مفاجآت حلوة. 💜</p>
+      <p style="color:#e8d5a5">— من شخص حضّرلك هالرحلة بمحبة</p>
+    </div>
+    <button onclick="go(0)">إعادة الرحلة ↻</button>
+  </section>
+  <footer>صُنعت بحب وتفاصيل بنفسجية صغيرة 💜</footer>
+</main>
+<script>
+function go(n){document.querySelectorAll('.step').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active')}
+function answer(n,ok){let m=document.getElementById('m'+n);if(ok){m.textContent='إجابة صحيحة! انفتح الباب التالي 💜';setTimeout(()=>go(n+1),650)}else{m.textContent='مو هاد الجواب… جرّبي مرة تانية يا طيوبتي 🎀'}}
+function choose(word){go(4)}
+</script>
+</body></html>
