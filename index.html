@@ -76,4 +76,15 @@ function go(n){document.querySelectorAll('.step').forEach(x=>x.classList.remove(
 function answer(n,ok){let m=document.getElementById('m'+n);if(ok){m.textContent='إجابة صحيحة! انفتح الباب التالي 💜';setTimeout(()=>go(n+1),650)}else{m.textContent='مو هاد الجواب… جرّبي مرة تانية يا طيوبتي 🎀'}}
 function choose(word){go(4)}
 </script>
+  
+<div id="music-start" style="position:fixed;inset:0;background:#21152f;color:white;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:9999;font-size:22px;text-align:center;">
+  <p>اضغطي هون لتبدأ الحكاية 🎀</p>
+  <button onclick="document.getElementById('music').src += '&autoplay=1';document.getElementById('music-start').remove();" style="padding:15px 25px;border:0;border-radius:20px;font-size:18px;">ابدئي الحكاية 💜</button>
+</div>
+
+<iframe id="music" width="0" height="0"
+src="https://www.youtube.com/embed/o_1aF54DO60?enablejsapi=1"
+allow="autoplay; encrypted-media">
+</iframe>
+
 </body></html>
